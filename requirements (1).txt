@@ -1,0 +1,12 @@
+# gesture_controller/requirements.txt
+# Install with:  pip3 install -r requirements.txt --break-system-packages
+
+# Core vision stack
+opencv-python-headless==4.9.0.80   # headless build saves ~100 MB on Pi
+mediapipe==0.10.14                 # Hands solution
+
+# Serial communication
+pyserial==3.5
+
+# Raspberry Pi camera (optional – uncomment if using Pi Camera Module)
+# picamera2==0.3.19
